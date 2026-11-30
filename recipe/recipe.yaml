@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: spiderweb-framework
-  version: "2.8.0"
+  version: "2.8.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/spiderweb_framework-${{ version }}.tar.gz
-  sha256: 4c7a6b4d9e68067254628b4c541d02c9e67c6340b6e0d6ae551e634efbd1c75b
+  sha256: 1a35f81f400e108c020e59dade34d7264c8b373e2370ec50a697ca8bab989d3c
 
 build:
   number: 0
